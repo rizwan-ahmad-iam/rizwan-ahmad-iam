@@ -1,35 +1,23 @@
 # Rizwan Ahmad
+IAM | Microsoft Entra ID | Cloud Security Engineering
 
-**IAM | Microsoft Entra ID | Cloud Security Engineering** · United Kingdom
+I work on Microsoft Entra ID and Identity & Access Management: who should have access, why, for how long, and what evidence proves every change.
 
-Identity and access management focused on identity lifecycle operations: joiner, mover and leaver processes, group-based access, and audit/sign-in log verification — building toward Cloud Security Engineering on Microsoft Azure.
+Background: user-access and IT support at Torcia Education System, including staff/student access support for examination and attendance systems, alongside Microsoft 365, Windows, Active Directory and PowerShell support.
 
-Background: user-access and IT support at Torcia Education System, including staff/student access support for examination and attendance systems.
+Target: IAM, identity operations and access-management roles in London, Hertfordshire and UK hybrid/remote settings, building toward Cloud Security Engineering on Microsoft Azure.
 
-Targeting IAM Analyst, Identity Operations and Access Management roles in London, Hertfordshire and UK remote/hybrid.
+LinkedIn: https://www.linkedin.com/in/rizwan-ahmad-iam/
 
-## Flagship project
+## Portfolio
+Microsoft Entra ID / IAM portfolio — practical cases with native evidence, scripts, limits and lessons.
 
-| Project | What it demonstrates | Evidence |
+| Area | Status | Evidence |
 |---|---|---|
-| **[Microsoft Entra ID Identity Lifecycle Lab](https://github.com/rizwan-ahmad-iam/entra-iam-lab-portfolio)** | Joiner granted exactly the approved groups; mover's old access removed to zero before new access; leaver blocked and removed from all groups; sign-in failures investigated by error code | Native Entra audit and sign-in screenshots, redacted and indexed |
-
-Conditional Access, PIM and access reviews are designed in that project and clearly labelled as blocked by tenant licensing, not claimed as implemented.
-
-## Demonstrated
-
-- Microsoft Entra ID user lifecycle: joiner, mover, leaver
-- Group-based access and least-privilege checks
-- Audit-log and sign-in-log verification, including negative tests
-- Read-only Microsoft Graph PowerShell verification
-- Evidence capture, redaction and honest Implemented / Designed labelling
-
-## Tools
-
-Microsoft Entra ID · Microsoft Graph PowerShell · Azure portal · GitHub
-
-## Contact
-
-- LinkedIn: https://www.linkedin.com/in/rizwan-ahmad-iam/
-- GitHub: https://github.com/rizwan-ahmad-iam
-- Flagship project: https://github.com/rizwan-ahmad-iam/entra-iam-lab-portfolio
+| Identity lifecycle — joiner, mover, leaver | Implemented | Exactly two Finance groups; mover zero checkpoint; leaver denied 50057; audit/sign-in logs; read-only Graph checks |
+| Sign-in investigation | Implemented | Wrong-password 50126 separated from successful sign-in |
+| Privileged Identity Management (PIM) | Current work | Implementation evidence to follow |
+| Conditional Access and MFA | Current work | Implementation evidence to follow |
+| Access reviews | Current work | Implementation evidence to follow |
+| Guest access, SSO and RBAC | Planned cases | Added only when completed and repeated |
+| Graph / PowerShell automation | In use | Read-only lifecycle verification script; native terminal evidence to follow |
